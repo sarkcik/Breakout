@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Breakout</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="gameContainer">
+
+    <div id="hud">
+        <div>🏆 Score : <span id="score">0</span></div>
+        <div>❤️ Lives : <span id="lives">3</span></div>
+        <div>⭐ Level : <span id="level">1</span></div>
+    </div>
+
+    <canvas id="gameCanvas" width="900" height="600"></canvas>
+
+    <div id="overlay">
+        <h1>BREAKOUT</h1>
+        <p>Space를 눌러 시작!</p>
+        <button id="startBtn">START GAME</button>
+    </div>
+
+</div>
+
+<script src="game.js"></script>
+
+</body>
+</html>
